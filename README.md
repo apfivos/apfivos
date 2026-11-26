@@ -1,16 +1,18 @@
 # Apollon Foivos Bakis
 
-**Lead Engineer at [Alysis AI](https://alysisai.com/)**
+**Lead Engineer at Alysis AI**
 
-I build open-source AI agents for software development and everyday computer work. I studied quantitative finance at the University of Manchester, where I worked on options pricing and stochastic models.
+I build AI agents for software development and everyday work. My background is in quantitative finance at the University of Manchester.
 
-[Alysis documentation](https://alysiscode.com/docs) · [X](https://x.com/ApFoivosBakis)
+[Alysis AI](https://alysisai.com/) · [Alysis AI on GitHub](https://github.com/AlysisAi) · [X](https://x.com/ApFoivosBakis)
 
-## Selected projects
+## What we build at Alysis AI
 
-| Project | What it does |
-| --- | --- |
-| **[Alysis Code](https://github.com/AlysisAi/AlysisCode)** | Open-source coding agent for the terminal and desktop. |
-| **[Flapify](https://github.com/apfivos/flapify)** | Turns any screen into a mechanical-style split-flap display. [Try it live](https://flapify.app). |
-| **[Advanced Option Pricing](https://github.com/apfivos/Derivatives-CWA)** | Python implementations of binomial trees and Monte Carlo methods for pricing options. |
-| **[Stochastic Calculus](https://github.com/apfivos/Stochastic_Calculus)** | Prices European and barrier options with geometric Brownian motion and the Heston model. |
+- **Alysis Code** is an open-source coding agent for the desktop and terminal. It helps you build, fix, and test software with the model you choose. [Source code](https://github.com/AlysisAi/AlysisCode) · [Documentation](https://alysiscode.com/docs)
+- **Alysis Work** turns everyday requests into documents and spreadsheets. For example, it can compare supplier quotes and organise the results into a spreadsheet. [Explore Alysis Work](https://alysisai.com/products/alysis-work)
+- **Alysis Owls** are AI assistants for recurring tasks. They can work on your computer or in the cloud. [Explore Alysis Owls](https://alysisai.com/products/alysis-owls)
+
+## Research
+
+- **Alysis Litmus** is an open-source scanner that screens code models for backdoors that make them generate commands to download and run untrusted code. [Alysis Litmus on GitHub](https://github.com/AlysisAi/alysis-litmus)
+- **Catching Poisoned Code Models** is a technical report I co-authored on behavioural screening for fetch-execute backdoors in small code models. [Read the report](https://alysisai.com/research/catching-poisoned-code-models) · [PDF](https://alysisai.com/research/catching-poisoned-code-models/report.pdf)
