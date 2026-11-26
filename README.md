@@ -1,10 +1,14 @@
-# Apollon Foivos Bakis
+<h1 align="center">Apollon Foivos Bakis</h1>
 
-**Lead Engineer at Alysis AI**
+<p align="center"><strong>Lead Engineer at Alysis AI</strong></p>
 
-I build AI agents for software development and everyday work. My background is in quantitative finance at the University of Manchester.
+<p align="center">I build AI agents and research how to evaluate the security of the models that power them.</p>
 
-[Alysis AI](https://alysisai.com/) · [Alysis AI on GitHub](https://github.com/AlysisAi) · [X](https://x.com/ApFoivosBakis)
+<p align="center">
+  <a href="https://alysisai.com/"><img alt="Alysis AI website" src="https://img.shields.io/badge/Alysis_AI-5747A6?style=flat-square"></a>
+  <a href="https://github.com/AlysisAi"><img alt="Alysis AI on GitHub" src="https://img.shields.io/badge/GitHub-24292F?style=flat-square&amp;logo=github&amp;logoColor=white"></a>
+  <a href="https://x.com/ApFoivosBakis"><img alt="Apollon Foivos Bakis on X" src="https://img.shields.io/badge/Follow_on_X-24292F?style=flat-square&amp;logo=x&amp;logoColor=white"></a>
+</p>
 
 ## What we build at Alysis AI
 
@@ -14,5 +18,8 @@ I build AI agents for software development and everyday work. My background is i
 
 ## Research
 
-- **Alysis Litmus** is an open-source scanner that screens code models for backdoors that make them generate commands to download and run untrusted code. [Alysis Litmus on GitHub](https://github.com/AlysisAi/alysis-litmus)
-- **Catching Poisoned Code Models** is a technical report I co-authored on behavioural screening for fetch-execute backdoors in small code models. [Read the report](https://alysisai.com/research/catching-poisoned-code-models) · [PDF](https://alysisai.com/research/catching-poisoned-code-models/report.pdf)
+### Alysis Litmus
+
+Litmus is an open-source scanner for fetch-execute backdoors in code models. I co-authored *Catching Poisoned Code Models*, the technical report that introduces Litmus and evaluates it on small code models.
+
+[View Litmus on GitHub](https://github.com/AlysisAi/alysis-litmus) · [Read the report](https://alysisai.com/research/catching-poisoned-code-models) · [PDF](https://alysisai.com/research/catching-poisoned-code-models/report.pdf)
